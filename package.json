@@ -1,24 +1,24 @@
 {
-  "name": "@marycynthia2020/simple-maths",
-  "version": "1.0.1",
+  "name": "chinemerem-simple-maths",
+  "version": "1.0.0",
   "description": "This is a package for performing simple mathematical operations",
   "keywords": [
     "maths",
+    "solve",
     "simple",
     "arithemetic",
     "perform",
     "evaluate",
-    "solve",
     "math",
     "basic"
   ],
-  "homepage": "https://github.com/marycynthia2020/simple-maths#readme",
+  "homepage": "https://github.com/marycynthia2020/chinemerem-simple-maths#readme",
   "bugs": {
-    "url": "https://github.com/marycynthia2020/simple-maths/issues"
+    "url": "https://github.com/marycynthia2020/chinemerem-simple-maths/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/marycynthia2020/simple-maths.git"
+    "url": "git+https://github.com/marycynthia2020/chinemerem-simple-maths.git"
   },
   "license": "ISC",
   "author": "Chinemerem Ugbaja",
